@@ -1,0 +1,8 @@
+{
+  "info": { "name": "CareID API Testing" },
+  "item": [
+    { "name": "GET Eligibility - Valid", "request": { "method": "GET", "url": "https://api.example.com/eligibility/12345" } },
+    { "name": "POST Intake - Valid", "request": { "method": "POST", "url": "https://api.example.com/intake", "body": { "mode": "raw", "raw": "{\"memberId\":\"12345\",\"name\":\"Test User\"}" } } },
+    { "name": "POST Intake - Missing Field", "request": { "method": "POST", "url": "https://api.example.com/intake", "body": { "mode": "raw", "raw": "{\"name\":\"Test User\"}" } } }
+  ]
+}
